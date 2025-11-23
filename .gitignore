@@ -1,0 +1,32 @@
+# Project binaries
+/server-select
+/server-poll
+/server-epoll
+/server-single
+/multiple-client
+
+# Object and library files
+*.o
+*.a
+*.so
+*.dylib
+
+# Debug/build outputs
+*.out
+*.log
+core
+core.*
+*.dSYM/
+
+# Tools metadata
+compile_commands.json
+.ccache/
+
+# Editor/OS files
+.DS_Store
+Thumbs.db
+*~
+tags
+cscope.*
+
+
